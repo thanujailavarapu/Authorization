@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Account - Custom Digital Art Commissions</title>
+
+<link rel="stylesheet" href="mystyle.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h2>Custom Digital Art Commissions</h2>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="order.html">Order</a>
+            <a href="auth.html">Account</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- LOGIN SECTION -->
+        <section id="login-section">
+            <h1>Login</h1>
+            <p>Welcome back! Please login to your account.</p>
+
+            <form action="#" method="post">
+
+                <label>Email Address</label><br>
+                <input type="email" name="login_email" required><br><br>
+
+                <label>Password</label><br>
+                <input type="password" name="login_password" required><br><br>
+
+                <label>
+                    <input type="checkbox" name="remember">
+                    Remember Me
+                </label><br><br>
+
+                <button type="submit">Login</button>
+
+                <p>
+                    Not a user?
+                    <a href="#signup-section">Sign Up Here</a>
+                </p>
+
+            </form>
+        </section>
+
+        <hr><br><br>
+
+        <!-- SIGN UP SECTION -->
+        <section id="signup-section">
+            <h1>Create Account</h1>
+            <p>Fill in the details to register.</p>
+
+            <form action="#" method="post" enctype="multipart/form-data">
+
+                <label>Full Name</label><br>
+                <input type="text" name="fullname" required><br><br>
+
+                <label>Mobile Number</label><br>
+                <input type="tel" name="mobile" required><br><br>
+
+                <label>Email Address</label><br>
+                <input type="email" name="email" required><br><br>
+
+                <label>Confirm Email</label><br>
+                <input type="email" name="confirm_email" required><br><br>
+
+                <label>Address</label><br>
+                <textarea name="address" rows="3" required></textarea><br><br>
+
+                <label>Upload Profile Photo</label><br>
+                <input type="file" name="photo" accept="image/*"><br><br>
+
+                <label>Create Password</label><br>
+                <input type="password" name="password" required><br><br>
+
+                <label>Confirm Password</label><br>
+                <input type="password" name="confirm_password" required><br><br>
+
+                <button type="submit">Register</button>
+
+                <p>
+                    Already have an account?
+                    <a href="#login-section">Login Here</a>
+                </p>
+
+            </form>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2024 Custom Digital Art Commissions. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

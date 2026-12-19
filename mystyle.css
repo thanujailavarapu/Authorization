@@ -1,0 +1,249 @@
+/* GOOGLE FONT */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+/* GENERAL STYLING */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2, #f093fb);
+    min-height: 100vh;
+    color: #333;
+}
+
+/* HEADER */
+header {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+header h2 {
+    color: #764ba2;
+    font-size: 23px;
+    font-weight: 700;
+}
+
+/* NAVIGATION */
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #444;
+    font-size: 15px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #9b59b6;
+}
+
+/* MAIN CONTAINER */
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 60px 20px 60px 60px;
+}
+
+/* LOGIN AND SIGNUP CARDS */
+section {
+    width: 100%;
+    max-width: 480px;
+    background: white;
+    padding: 40px;
+    margin-bottom: 30px;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.18);
+    animation: fadeIn 0.8s ease-in-out;
+}
+
+/* SECTION HEADINGS */
+section h1 {
+    text-align: center;
+    font-size: 30px;
+    font-weight: 700;
+    color: #764ba2;
+    margin-bottom: 10px;
+}
+
+section > p {
+    text-align: center;
+    font-size: 14px;
+    color: #777;
+    margin-bottom: 30px;
+}
+
+/* FORM LABELS */
+form label {
+    display: inline-block;
+    font-size: 14px;
+    font-weight: 500;
+    color: #444;
+    margin-bottom: 8px;
+}
+
+/* INPUT FIELDS */
+form input:not([type="checkbox"]):not([type="file"]),
+form textarea {
+    width: 100%;
+    padding: 13px 15px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    background: #f9f9ff;
+    font-family: 'Poppins', Arial, sans-serif;
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s;
+}
+
+/* INPUT FOCUS EFFECT */
+form input:focus,
+form textarea:focus {
+    border-color: #9b59b6;
+    box-shadow: 0 0 8px rgba(155, 89, 182, 0.25);
+    background: white;
+}
+
+/* TEXTAREA */
+textarea {
+    resize: vertical;
+    min-height: 90px;
+}
+
+/* CHECKBOX */
+input[type="checkbox"] {
+    accent-color: #764ba2;
+    margin-right: 8px;
+    cursor: pointer;
+}
+
+/* FILE UPLOAD */
+input[type="file"] {
+    width: 100%;
+    padding: 12px;
+    background: #f5f3ff;
+    border: 2px dashed #b39ddb;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+/* BUTTONS */
+button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    font-family: 'Poppins', Arial, sans-serif;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* BUTTON HOVER */
+button:hover {
+    background: linear-gradient(135deg, #764ba2, #9b59b6);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(118, 75, 162, 0.3);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+/* LOGIN AND REGISTER LINKS */
+form p {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 14px;
+    color: #666;
+}
+
+form p a {
+    color: #764ba2;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+form p a:hover {
+    text-decoration: underline;
+}
+
+/* REMOVE HORIZONTAL LINE */
+hr {
+    display: none;
+}
+
+/* FOOTER */
+footer {
+    background: rgba(255, 255, 255, 0.95);
+    text-align: center;
+    padding: 20px;
+    color: #666;
+    font-size: 13px;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+        padding: 20px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    main {
+        padding: 30px 15px;
+        align-items: flex-start;
+    }
+
+    section {
+        padding: 25px 20px;
+    }
+
+    section h1 {
+        font-size: 25px;
+    }
+
+    header h2 {
+        font-size: 20px;
+    }
+}
